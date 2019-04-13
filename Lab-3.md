@@ -11,4 +11,4 @@ The approach we took to complete this in class project (Lab 3) were to fully set
 
 ### Workflow
 
-The workflow for our Lab 3 we had to integrate many component together to provide a meaningful use case. We had to integrate Wifi Sensor, Light Sensor, Arduino, MIT App Inventor, and a mobile application.
+The workflow for our Lab 3 we had to integrate many component together to provide a meaningful use case. We had to integrate a Wifi Sensor, Light Sensor, Arduino, MIT App Inventor, and display the light data in a graphical form to the user's mobile application. And we used Thingspeak to create the visual effect before we transfer the graph to the user.

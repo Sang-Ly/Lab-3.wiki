@@ -2,9 +2,15 @@
 https://www.youtube.com/watch?v=ZC8c77nUO6s&feature=youtu.be
 
 ### Sources Code
-### Sang Ly - ID 5 -- WIKI
+## Arudino
 https://github.com/Sang-Ly/Lab-3/blob/master/LAB_3.ino
+## MIT App Inventor
 https://github.com/Sang-Ly/Lab-3/blob/master/Lab3.aia
+
+### Sang Ly - ID 5 -- WIKI
+
+### Gulnoza Khakimova  - ID 3 -- WIKI
+https://github.com/Gnkhakimova/CS5590-IoT/wiki/Lab-3
 
 ### Introduction
 

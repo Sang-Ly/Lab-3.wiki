@@ -21,3 +21,12 @@ The workflow for our Lab 3 were, we had to integrate many component together to 
 ### Circuit Diagram
 <a href="http://tinypic.com?ref=w8n9tv" target="_blank"><img src="http://i66.tinypic.com/w8n9tv.png" border="0" alt="Image and video hosting by TinyPic"></a>
 We used this diagram to connect our WiFi Sensor to our Arduino.
+<a href="http://tinypic.com?ref=ngw0o0" target="_blank"><img src="http://i65.tinypic.com/ngw0o0.png" border="0" alt="Image and video hosting by TinyPic"></a>
+We used this diagram to connect our Light Sensor to our Arduino.
+<a href="http://tinypic.com?ref=657m0o" target="_blank"><img src="http://i67.tinypic.com/657m0o.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
+<a href="http://tinypic.com?ref=2uszku0" target="_blank"><img src="http://i64.tinypic.com/2uszku0.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
+This is our MIT App Inventor flow chart that we used.
+
+### Parameter
+
+The parameter we used to complete this Lab 2 assignment consist of the following WiFi Sensor, so that we can connect our mobile device over wireless connection. The next parameter is Light Sensor, which is used to generate light data and we collect those data using Arduino. The next parameter is Thingspeak, we used Thingspeak to display the collected data into a visual graph and from there we transfer the graph to the mobile device for the user.

@@ -8,6 +8,7 @@ https://github.com/Sang-Ly/Lab-3/blob/master/LAB_3.ino
 https://github.com/Sang-Ly/Lab-3/blob/master/Lab3.aia
 
 ### Sang Ly - ID 5 -- WIKI
+https://github.com/Sang-Ly/Lab-3/wiki/Lab-3
 
 ### Gulnoza Khakimova  - ID 3 -- WIKI
 https://github.com/Gnkhakimova/CS5590-IoT/wiki/Lab-3

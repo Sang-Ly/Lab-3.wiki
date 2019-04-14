@@ -11,4 +11,11 @@ The approach we took to complete this in class project (Lab 3) were to fully set
 
 ### Workflow
 
-The workflow for our Lab 3 we had to integrate many component together to provide a meaningful use case. We had to integrate a Wifi Sensor, Light Sensor, Arduino, MIT App Inventor, and display the light data in a graphical form to the user's mobile application. And we used Thingspeak to create the visual effect before we transfer the graph to the user.
+The workflow for our Lab 3 were, we had to integrate many component together to provide a meaningful use case. We had to integrate a Wifi Sensor, Light Sensor, Arduino, MIT App Inventor, and display the light data in a graphical form to the user's mobile application. And we used Thingspeak to create the visual effect before we transfer the graph to the user. All of the component combine together we created a mobile application where the user can turn on and off data transferring from a Light Sensor to their mobile phone.
+<a href="http://tinypic.com?ref=2rngbc2" target="_blank"><img src="http://i67.tinypic.com/2rngbc2.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
+<a href="http://tinypic.com?ref=110gktu" target="_blank"><img src="http://i66.tinypic.com/110gktu.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
+<a href="http://tinypic.com?ref=2yw7dlh" target="_blank"><img src="http://i65.tinypic.com/2yw7dlh.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
+
+### Circuit Diagram
+<a href="http://tinypic.com?ref=w8n9tv" target="_blank"><img src="http://i66.tinypic.com/w8n9tv.png" border="0" alt="Image and video hosting by TinyPic"></a>
+We used this diagram to connect our WiFi Sensor to our Arduino.

@@ -1,3 +1,7 @@
+### Sources Code
+### Sang Ly - ID 5 -- WIKI
+https://github.com/Sang-Ly/Lab-3/blob/master/LAB_3.ino
+
 ### Introduction
 
 Create an in class project (Lab 3) that integrate the following parts any sensor (Light), WiFi sensor, Arduino, MIT App Inventor, and visualization on mobile phone using Thingspeak. Using the Light Sensor to display the light data in a form of a graph to the user over WiFi connection. Also, allow the user to be able to turn on and off the data transferring from the Light Sensor.

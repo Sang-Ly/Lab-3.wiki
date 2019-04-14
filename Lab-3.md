@@ -1,3 +1,6 @@
+### Video
+https://www.youtube.com/watch?v=ZC8c77nUO6s&feature=youtu.be
+
 ### Sources Code
 ### Sang Ly - ID 5 -- WIKI
 https://github.com/Sang-Ly/Lab-3/blob/master/LAB_3.ino

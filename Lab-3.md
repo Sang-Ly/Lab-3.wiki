@@ -13,6 +13,9 @@ https://github.com/Sang-Ly/Lab-3/wiki/Lab-3
 ### Gulnoza Khakimova  - ID 3 -- WIKI
 https://github.com/Gnkhakimova/CS5590-IoT/wiki/Lab-3
 
+### Murali Krishna Sai Chukka - ID 2 -- WIKI
+https://github.com/chkrish9/CS5590-IoT-Lab/wiki/Lab3
+
 ### Introduction
 
 Create an in class project (Lab 3) that integrate the following parts any sensor (Light), WiFi sensor, Arduino, MIT App Inventor, and visualization on mobile phone using Thingspeak. Using the Light Sensor to display the light data in a form of a graph to the user over WiFi connection. Also, allow the user to be able to turn on and off the data transferring from the Light Sensor.

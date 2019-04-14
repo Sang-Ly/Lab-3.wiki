@@ -15,6 +15,8 @@ The workflow for our Lab 3 were, we had to integrate many component together to 
 <a href="http://tinypic.com?ref=2rngbc2" target="_blank"><img src="http://i67.tinypic.com/2rngbc2.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
 <a href="http://tinypic.com?ref=110gktu" target="_blank"><img src="http://i66.tinypic.com/110gktu.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
 <a href="http://tinypic.com?ref=2yw7dlh" target="_blank"><img src="http://i65.tinypic.com/2yw7dlh.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
+<a href="http://tinypic.com?ref=21o07c1" target="_blank"><img src="http://i68.tinypic.com/21o07c1.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
+<a href="http://tinypic.com?ref=91do5g" target="_blank"><img src="http://i67.tinypic.com/91do5g.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
 
 ### Circuit Diagram
 <a href="http://tinypic.com?ref=w8n9tv" target="_blank"><img src="http://i66.tinypic.com/w8n9tv.png" border="0" alt="Image and video hosting by TinyPic"></a>
